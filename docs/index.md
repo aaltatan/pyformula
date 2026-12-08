@@ -1,3 +1,7 @@
+---
+title: Business formulas in Python, composable and stored as JSON
+---
+
 # pyformula
 
 **Arithmetic over your objects as small, typed, composable formulas.**
