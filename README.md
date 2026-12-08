@@ -1,5 +1,7 @@
 # pyformula
 
+![pyformula banner](https://raw.githubusercontent.com/aaltatan/pyformula/main/.github/social-preview.png)
+
 A lightweight, typed Python library for composing business rules as reusable, executable numeric formulas.
 
 **Documentation: <https://aaltatan.github.io/pyformula/>**
