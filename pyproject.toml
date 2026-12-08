@@ -1,6 +1,6 @@
 [project]
 name = "pyformula"
-version = "0.3.0"
+version = "0.3.1"
 description = "A lightweight, typed Python library for composing business rules as reusable, executable numeric formulas."
 readme = "README.md"
 authors = [{ name = "aaltatan", email = "a.altatan@gmail.com" }]
@@ -10,7 +10,7 @@ dependencies = [
 ]
 classifiers = [
     "Programming Language :: Python :: 3",
-    "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
+    "License :: OSI Approved :: MIT License",
     "Operating System :: OS Independent",
 ]
 

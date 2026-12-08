@@ -4,7 +4,7 @@ site_url: https://aaltatan.github.io/pyformula/
 repo_url: https://github.com/aaltatan/pyformula
 repo_name: aaltatan/pyformula
 edit_uri: edit/main/docs/
-copyright: GPL-3.0-or-later
+copyright: MIT
 
 theme:
   name: material

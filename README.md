@@ -975,3 +975,7 @@ In other words:
 - `pyformula` computes the value
 
 This pairing is especially useful when the final output is numeric but the decision logic itself is rule-driven.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
