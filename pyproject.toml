@@ -1,6 +1,6 @@
 [project]
 name = "pyformula"
-version = "0.3.1"
+version = "0.3.2"
 description = "A lightweight, typed Python library for composing business rules as reusable, executable numeric formulas."
 readme = "README.md"
 authors = [{ name = "aaltatan", email = "a.altatan@gmail.com" }]
